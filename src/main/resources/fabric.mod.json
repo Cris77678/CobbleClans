@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleclans",
+  "version": "${version}",
+  "name": "CobbleClans",
+  "description": "MMORPG clan system for Cobblemon servers.",
+  "authors": ["TuServidor"],
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.tuservidor.cobbleclans.CobbleClans"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.3",
+    "minecraft": "1.21.1"
+  }
+}
